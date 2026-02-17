@@ -1,0 +1,2 @@
+docker run -d --gpus all -p 8384:80   ghcr.io/huggingface/text-embeddings-inference:latest   --model-id BAAI/bge-reranker-v2-m3
+docker run -d --gpus all -p 8384:80   ghcr.io/huggingface/text-embeddings-inference:latest   --model-id hotchpotch/japanese-bge-reranker-v2-m3-v1
