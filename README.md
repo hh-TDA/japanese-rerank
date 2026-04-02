@@ -38,6 +38,18 @@ docker compose up -d bge-reranker
 docker compose down
 ```
 
+## ライセンス
+
+| モデル | ライセンス |
+|---|---|
+| BAAI/bge-reranker-v2-m3 | Apache 2.0 |
+| hotchpotch/japanese-bge-reranker-v2-m3-v1 | MIT |
+
+両モデルとも商用利用可能なオープンソースライセンスです。
+
+オンプレ環境での利用（Dify・Ollamaとの連携、社内RAGシステムへの組み込みなど）は制限なく使用できます。
+モデルを改変・派生して配布する場合や、モデル自体を組み込んだサービスを外部公開する場合は、Apache 2.0の著作権表示などの条件を遵守してください。
+
 ## APIの使用例
 
 ```bash
