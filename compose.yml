@@ -1,0 +1,26 @@
+services:
+  bge-reranker:
+    image: ghcr.io/huggingface/text-embeddings-inference:latest
+    command: --model-id BAAI/bge-reranker-v2-m3
+    ports:
+      - "8384:80"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+  japanese-bge-reranker:
+    image: ghcr.io/huggingface/text-embeddings-inference:latest
+    command: --model-id hotchpotch/japanese-bge-reranker-v2-m3-v1
+    ports:
+      - "8385:80"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
